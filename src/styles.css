@@ -1,0 +1,299 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1d2635;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(43, 115, 255, 0.09), rgba(19, 160, 133, 0.1)),
+    #f4f7fb;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.page {
+  width: min(1080px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 42px 0;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #0f766e;
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 4.8rem);
+  line-height: 0.98;
+}
+
+.hero p:last-child {
+  max-width: 680px;
+  margin: 14px 0 0;
+  color: #5d6a7f;
+  font-size: 1.04rem;
+}
+
+.reset-button,
+.practice-form button {
+  min-height: 44px;
+  background: #2563eb;
+  color: white;
+  padding: 0 16px;
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.22);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.stat,
+.practice-form,
+.toolbar,
+.exercise,
+.empty {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(111, 126, 154, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 18px 42px rgba(25, 36, 64, 0.08);
+}
+
+.stat {
+  padding: 18px;
+}
+
+.stat span,
+label span {
+  display: block;
+  color: #667085;
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 2rem;
+}
+
+.practice-form {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 160px 130px 150px;
+  gap: 12px;
+  align-items: end;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  background: #fff;
+  color: #1d2635;
+  outline: none;
+  padding: 0 12px;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters button,
+.delete,
+.star {
+  min-height: 40px;
+  background: #edf2f7;
+  color: #354054;
+  padding: 0 14px;
+}
+
+.filters button.selected {
+  background: #172033;
+  color: white;
+}
+
+.search {
+  max-width: 260px;
+}
+
+.exercise-list {
+  display: grid;
+  gap: 12px;
+}
+
+.exercise {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 16px;
+}
+
+.exercise.done {
+  opacity: 0.68;
+}
+
+.exercise.done h2 {
+  text-decoration: line-through;
+}
+
+.exercise h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  color: #667085;
+  font-size: 0.9rem;
+}
+
+.meta span,
+.meta strong {
+  border-radius: 999px;
+  background: #e6f4f1;
+  color: #145c50;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.meta strong {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.star {
+  width: 42px;
+  padding: 0;
+  color: #8a94a6;
+}
+
+.star.active {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.delete {
+  color: #b42318;
+  background: #fee2e2;
+}
+
+.empty {
+  padding: 36px 20px;
+  text-align: center;
+}
+
+.empty h2 {
+  margin: 0 0 8px;
+}
+
+.empty p {
+  margin: 0;
+  color: #667085;
+}
+
+@media (max-width: 820px) {
+  .hero,
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .practice-form {
+    grid-template-columns: 1fr;
+  }
+
+  .search {
+    max-width: none;
+  }
+
+  .exercise {
+    grid-template-columns: 24px minmax(0, 1fr);
+  }
+
+  .actions {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    width: min(100% - 20px, 1080px);
+    padding: 26px 0;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
